@@ -1,0 +1,20 @@
+{
+  "config": {
+    "episodes": 1000,
+    "grid_size": 5,
+    "n_obstacles": 3,
+    "learning_rate": 0.001,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.01,
+    "epsilon_decay": 0.995,
+    "batch_size": 64
+  },
+  "results": {
+    "final_epsilon": 0.01,
+    "total_training_steps": 92916,
+    "final_avg_reward": -480.98,
+    "final_success_rate": 0.02,
+    "best_episode_reward": 93.0
+  }
+}

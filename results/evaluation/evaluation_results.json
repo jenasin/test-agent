@@ -1,0 +1,11 @@
+{
+  "model_path": "results/training/dqn_20250930_203941/model_final.pt",
+  "n_episodes": 100,
+  "avg_reward": -242.1,
+  "std_reward": 808.2920944807018,
+  "avg_length": 100.0,
+  "std_length": 0.0,
+  "success_rate": 0.0,
+  "best_reward": -100.0,
+  "worst_reward": -5000.0
+}
